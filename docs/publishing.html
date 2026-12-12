@@ -40,10 +40,9 @@ author=BlueFireStudios
                     <a href="/docs/first-wallpaper" class="side-link">2: Your First Wallpaper!</a>
                     <a href="/docs/host-api" class="side-link">3: The Host API</a>
                     <a href="/docs/performance" class="side-link">4: Performance</a>
+                    <a href="/docs/troubleshooting" class="side-link">5: Troubleshooting</a>
 
-                    <p class="curent-page">5: Troubleshooting</p>
-
-                    <a href="/docs/publishing" class="side-link">6: Publishing</a>
+                    <p class="curent-page">6: Publishing</p>
 
                 </aside>
             <div id="scrollable-part">
@@ -52,7 +51,49 @@ author=BlueFireStudios
             <hr class="hsep">
 
             <p class="main-p">
-                Under Construction!
+                So, you finished the wallpaper. Nice! Now, how does one get their wallpaper out on the ✨SHINY✨ <a href="/shop" class="undecorated-link">Wallpaper.html Shop</a> for the world to see? Well, it's simple! The rest of this page explains just that!
+                <br><br>
+            </p>
+            <h2 class="main-h2">Prerequisites</h2>
+            <hr class="hsep">
+            <p class="main-p">
+                Before we get on the publishing train, you need to have some stuff locked and loaded, here they are, in no particular order:
+            </p>
+            <ul class="main-p">
+                <li>Your wallpaper, all valid, with the <code class="indented-code">wallpaper.html</code> file, and the manifest comment (I do not need to go all over this again), zipped in a <code class="indented-code">.zip</code> file. Ensure that there is no nesting of folders within the zip file. You can avoid this while zipping by <em>selecting the contents of the folder</em> instead of the folder itself before zipping, check it; open the zip and see if you see another folder with the same name before getting to the contents.</li>
+                <li>Your aforementioned wallpaper, committed to a repository on Github, with your <code class="indented-code">.zip</code> file set as the release of your project.</li>
+                <li>Your release's download link, do this by right clicking on the <code class="indented-code">.zip</code> binary and selecting "Copy Link Address" or similar. you will get a URL that look ssomething like this: <code class="indented-code">https://github.com/[username]/[repository]/releases/download/[tags]/[wallpaper].zip</code></li>
+                <li>While you are at it, also copy the SHA256 hash of your <code class="indented-code">.zip</code> file for verification purposes.</li>
+                <li>And finally, a <code class="indented-code">raw.githubusercontent.com</code> file URL for your thumbnail image. Not to be confused with the <em>other</em> type of raw URL, with <code class="indented-code">?raw=true</code>and starting with the usual github.com, DO NOT USE THIS.</li>
+            </ul>
+            <p class="main-p">
+                Now, lets get started!
+            </p>
+            <h2 class="main-h2">Publishing</h2>
+            <hr class="hsep">
+            <p class="main-p">
+                Publishing your wallpaper is EASY! And it will be done in no time! Here are the steps:
+            </p>
+            <ul class="main-p">
+                <li>Go to the <a href="https://github.com/wallpaper-html/wallpaper-html.github.io" class="undecorated-link">Wallpaper.html GitHub repository</a>, hit the fork button, and create a fork on your account.</li>
+                <li>On your forked repo, go to the <code class="indented-code">sources,json</code> and hit edit.</li>
+                <li>Add a comma after after the last entry in the JSON array, and use the given template with your download URL, SHA256 hash, and thumbnail URL in place of the placeholders, and paste it on the next line, after the comma you just entered.</li>
+            </ul>
+<pre class="code-block"><code>{
+  "download": "https://github.com/your-username/your-repo/releases/download/your-tag/your-wallpaper.zip",
+  "sha256": "sef345-your-sha256-hash-36h363j63iu536h236h23y66JhijuhH8tgGyYyvGG",
+  "thumbnail": "https://raw.githubusercontent.com/your-username/your-repo/main/-yourthumbnail.png"
+}
+</code>
+</pre>
+            <ul class="main-p">
+                <li>Commit the changes, and create a pull request to the main repository.</li>
+                <li>Wait for me to review your pull request, and if everything is good, I will merge it, and your wallpaper will be on the shop ina few minutes!</li>
+            </ul>
+
+            <p class="main-p">
+                And that's it! You are now a published wallpaper author on Wallpaper.html! Congratulations!<br><br>
+                If you did somehow reach here and made a wallpaper and published it, I am grateful for your contribution, and I hope you had fun making it!
             </p>
 
             <div id="docs-nav">
