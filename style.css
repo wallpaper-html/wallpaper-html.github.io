@@ -562,3 +562,16 @@ html {
     filter: invert(1);
 }/* very last min, the icon was gray now!*/
 
+
+.footer-at-the-bottom-of-the-page {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-at-the-bottom-of-the-page #footer {
+    margin-top: auto;
+}
+
+.footer-at-the-bottom-of-the-page #wallpaper-detail {
+    width: 100%;
+}
