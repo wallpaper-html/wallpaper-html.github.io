@@ -1,4 +1,10 @@
 {
   "version": 1,
-  "wallpapers": []
+  "wallpapers": [
+    {
+      "download": "https://github.com/THEbluefirestudios/matrix-rain-wallpaper/releases/download/v1.0/matrix-rain-wallpaper.zip",
+      "sha256": "6ad29f60c7f1892c9139cad9bc59d10d71986f081c21b635ca0ac6f56f614254",
+      "thumbnail": "https://raw.githubusercontent.com/THEbluefirestudios/matrix-rain-wallpaper/main/thumbnail.png"
+    }
+  ]
 }
