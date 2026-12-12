@@ -2,21 +2,21 @@
   "version": 1,
   "wallpapers": [
     {
-      "id": "thebluefirestudios-matrix-rain-wallpaper",
-      "name": "Matrix Rain",
-      "description": "Matrix Rain!",
-      "author": "Wallpaper.html Team",
+      "id": "thebluefirestudios-blackhole-v2",
+      "name": "Blackhole V2",
+      "description": "A better rendtiton of the \"Blackhole\" wallpaper from Wallpaper.html!",
+      "author": "BlueFireStudios",
       "owner": "THEbluefirestudios",
-      "repo": "matrix-rain-wallpaper",
+      "repo": "blackhole-v2-wallpaper",
       "avatar": "https://github.com/THEbluefirestudios.png",
       "stars": 0,
       "version": "v1.0",
-      "size": 782637,
-      "download": "https://github.com/THEbluefirestudios/matrix-rain-wallpaper/releases/download/v1.0/matrix-rain-wallpaper.zip",
-      "sha256": "6ad29f60c7f1892c9139cad9bc59d10d71986f081c21b635ca0ac6f56f614254",
+      "size": 1103951,
+      "download": "https://github.com/THEbluefirestudios/blackhole-v2-wallpaper/releases/download/v1.0/blackhole-v2.zip",
+      "sha256": "fb68cf6797901bb291011df97dd33a4478113e4c921f42d5783eb51dc0f9efe4",
       "root": "",
-      "thumb": "/shop_cache/thumbs/thebluefirestudios-matrix-rain-wallpaper.webp",
-      "thumb_source": "https://raw.githubusercontent.com/THEbluefirestudios/matrix-rain-wallpaper/main/thumbnail.png",
+      "thumb": "/shop_cache/thumbs/thebluefirestudios-blackhole-v2.webp",
+      "thumb_source": "https://raw.githubusercontent.com/THEbluefirestudios/blackhole-v2-wallpaper/refs/heads/main/thumb.png",
       "updated": "2026-12-12"
     }
   ]
