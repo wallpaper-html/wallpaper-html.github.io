@@ -62,8 +62,8 @@ author=BlueFireStudios
             <ul class="main-p">
                 <li>Your wallpaper, all valid, with the <code class="indented-code">wallpaper.html</code> file, and the manifest comment (I do not need to go all over this again), zipped in a <code class="indented-code">.zip</code> file. Ensure that there is no nesting of folders within the zip file. You can avoid this while zipping by <em>selecting the contents of the folder</em> instead of the folder itself before zipping, check it; open the zip and see if you see another folder with the same name before getting to the contents.</li>
                 <li>Your aforementioned wallpaper, committed to a repository on Github, with your <code class="indented-code">.zip</code> file set as the release of your project.</li>
-                <li>Your release's download link, do this by right clicking on the <code class="indented-code">.zip</code> binary and selecting "Copy Link Address" or similar. you will get a URL that look ssomething like this: <code class="indented-code">https://github.com/[username]/[repository]/releases/download/[tags]/[wallpaper].zip</code></li>
-                <li>While you are at it, also copy the SHA256 hash of your <code class="indented-code">.zip</code> file for verification purposes.</li>
+                <li>Your release's download link, do this by right clicking on the <code class="indented-code">.zip</code> binary and selecting "Copy Link Address" or similar. you will get a URL that looks something like this: <code class="indented-code">https://github.com/[username]/[repository]/releases/download/[tag]/[wallpaper].zip</code></li>
+                <li>While you are at it, also copy the SHA256 hash of your <code class="indented-code">.zip</code> file for verification purposes. Github also adds a "sha256: " before the 64 character hash, so while using it, make sure to remove those first few characters.</li>
                 <li>And finally, a <code class="indented-code">raw.githubusercontent.com</code> file URL for your thumbnail image. Not to be confused with the <em>other</em> type of raw URL, with <code class="indented-code">?raw=true</code>and starting with the usual github.com, DO NOT USE THIS.</li>
             </ul>
             <p class="main-p">
@@ -76,19 +76,20 @@ author=BlueFireStudios
             </p>
             <ul class="main-p">
                 <li>Go to the <a href="https://github.com/wallpaper-html/wallpaper-html.github.io" class="undecorated-link">Wallpaper.html GitHub repository</a>, hit the fork button, and create a fork on your account.</li>
-                <li>On your forked repo, go to the <code class="indented-code">sources,json</code> and hit edit.</li>
-                <li>Add a comma after after the last entry in the JSON array, and use the given template with your download URL, SHA256 hash, and thumbnail URL in place of the placeholders, and paste it on the next line, after the comma you just entered.</li>
+                <li>On your forked repo, go to the <code class="indented-code">sources.json</code> and hit edit.</li>
+                <li>Add a comma after the last entry in the JSON array, and use the given template with your download URL, SHA256 hash (WITHOUT "sha256: "), and thumbnail URL in place of the placeholders, and paste it on the next line, after the comma you just entered.</li>
             </ul>
 <pre class="code-block"><code>{
   "download": "https://github.com/your-username/your-repo/releases/download/your-tag/your-wallpaper.zip",
-  "sha256": "sef345-your-sha256-hash-36h363j63iu536h236h23y66JhijuhH8tgGyYyvGG",
-  "thumbnail": "https://raw.githubusercontent.com/your-username/your-repo/main/-yourthumbnail.png"
+  "sha256": "your-sha-hash-64-characters",
+  "thumbnail": "https://raw.githubusercontent.com/your-username/your-repo/main/your-thumbnail.png"
 }
 </code>
 </pre>
             <ul class="main-p">
                 <li>Commit the changes, and create a pull request to the main repository.</li>
-                <li>Wait for me to review your pull request, and if everything is good, I will merge it, and your wallpaper will be on the shop ina few minutes!</li>
+                <li>An automatic check will download your zip and verify everything. If it shows a red X, open Details and read the Problems list, fix your entry, and the check will re-run on its own.</li>
+                <li>After a successful run, wait for me to review your pull request, and if everything is good, I will merge it, and your wallpaper will be on the shop in a few minutes!</li>
             </ul>
 
             <p class="main-p">
