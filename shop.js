@@ -211,7 +211,6 @@ function initDetail(detail) {// for wallpaper detail page, at wallpaper.html?id=
 
 
 //main
-trimBackgroundVideo();
 
 const listElement = document.getElementById('wallpaper-list');
 const detailElement = document.getElementById('wallpaper-detail');
