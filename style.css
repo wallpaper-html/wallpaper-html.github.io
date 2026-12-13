@@ -575,3 +575,64 @@ html {
 .footer-at-the-bottom-of-the-page #wallpaper-detail {
     width: 100%;
 }
+/* now we begin the mobile friendly stuff */
+
+@media (max-width: 600px) {
+  #top-nav {
+    font-size: 0;
+    display: flex;
+    align-items: center;
+  }
+  #logo {
+    height: 30px;
+    margin: 10px 0px 10px 20px;
+  }
+  .navbar-link {
+    margin-bottom: 0 15px;
+  }
+  #nav-vsep {
+    line-height: 1;
+    font-size: 32px;
+    margin: 0 15px;
+  }
+  #main-img {
+    max-width: 150%;
+    overflow-x: hidden;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  #shop-preview {
+    display: block;
+    width: 140%;
+    max-width: none;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .feature  {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+  .feature.reverse {
+    flex-direction: column;
+  }
+  .wallpaper-item {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    width: 100%;
+  }
+
+  .wallpaper-image {
+    grid-row: auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .view-btn {
+    grid-column: 1;
+  }
+  
+}
