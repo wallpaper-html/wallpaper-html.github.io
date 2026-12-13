@@ -390,7 +390,53 @@ td {
     border: 1px solid rgba(255, 255, 255, 0.14);
     text-align: left;
 }
+/* now we begin the mobile friendly stuff */
 
+@media (max-width: 600px) {
+  #top-nav {
+    font-size: 0;
+    display: flex;
+    align-items: center;
+  }
+  #logo {
+    height: 30px;
+    margin: 10px 0px 10px 20px;
+  }
+  .navbar-link {
+    margin-bottom: 0 15px;
+  }
+  #nav-vsep {
+    line-height: 1;
+    font-size: 32px;
+    margin: 0 15px;
+  }
+  .main-h1 {
+    font-size: 36px;
+    max-width: 90%;
+  }
+  .hsep {
+    margin: 30px 10px;
+  }
+  .main-h2 {
+    font-size: 24px;
+    max-width: 90%;
+  }
+  .main-p {
+    font-size: 16px;
+    max-width: 90%;
+  }
+  .code-block {
+    font-size: 16px;
+    max-width: 90%;
+  }
+  .main-img {
+    max-width: 90%;
+    margin-left: 10px;
+  }
+  .previous-page-link, .next-page-link {
+    margin: 5px 20px;
+  }
+}
 th {
     background: rgba(22, 22, 22, 0.85); 
 }
